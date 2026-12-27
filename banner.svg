@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 224" width="1200" height="224" font-family="-apple-system,BlinkMacSystemFont,Inter,Arial,sans-serif">
+<defs>
+  <linearGradient id="bg" x2="1" y2=".25"><stop stop-color="#10182f"/><stop offset=".58" stop-color="#191637"/><stop offset="1" stop-color="#271844"/></linearGradient>
+  <linearGradient id="spectrum" gradientUnits="userSpaceOnUse" x1="570" x2="1200"><stop stop-color="#47ddff" stop-opacity="0"/><stop offset=".25" stop-color="#75e8ff"/><stop offset=".68" stop-color="#aa8cff"/><stop offset="1" stop-color="#ff88cf"/></linearGradient>
+  <clipPath id="frame"><rect width="1200" height="224" rx="32"/></clipPath>
+</defs>
+<g clip-path="url(#frame)"><rect width="1200" height="224" fill="url(#bg)"/>
+<g fill="none" stroke="url(#spectrum)" stroke-width="2"><path d="M556 122 C690 190 710 -75 855 132 S1010 -167 1230 235" opacity="0.98"/>
+<path d="M556 122 C690 185 710 -60 855 134 S1010 -151 1230 227" opacity="0.75"/>
+<path d="M556 122 C690 179 710 -45 855 136 S1010 -135 1230 220" opacity="0.58"/>
+<path d="M556 122 C690 174 710 -31 855 138 S1010 -119 1230 212" opacity="0.45"/>
+<path d="M556 122 C690 168 710 -16 855 140 S1010 -103 1230 204" opacity="0.37"/>
+<path d="M556 122 C690 163 710 -1 855 142 S1010 -87 1230 197" opacity="0.31"/>
+<path d="M556 122 C690 157 710 14 855 145 S1010 -70 1230 189" opacity="0.27"/>
+<path d="M556 122 C690 152 710 28 855 147 S1010 -54 1230 181" opacity="0.25"/>
+<path d="M556 122 C690 147 710 43 855 149 S1010 -38 1230 173" opacity="0.24"/>
+<path d="M556 122 C690 141 710 58 855 151 S1010 -22 1230 166" opacity="0.23"/>
+<path d="M556 122 C690 136 710 73 855 153 S1010 -6 1230 158" opacity="0.23"/>
+<path d="M556 122 C690 130 710 88 855 155 S1010 10 1230 150" opacity="0.23"/>
+<path d="M556 122 C690 125 710 102 855 157 S1010 26 1230 143" opacity="0.23"/>
+<path d="M556 122 C690 119 710 117 855 159 S1010 42 1230 135" opacity="0.23"/>
+<path d="M556 122 C690 114 710 132 855 161 S1010 58 1230 127" opacity="0.23"/>
+<path d="M556 122 C690 108 710 147 855 163 S1010 74 1230 120" opacity="0.24"/>
+<path d="M556 122 C690 103 710 162 855 165 S1010 90 1230 112" opacity="0.25"/>
+<path d="M556 122 C690 98 710 176 855 167 S1010 106 1230 104" opacity="0.27"/>
+<path d="M556 122 C690 92 710 191 855 170 S1010 123 1230 96" opacity="0.31"/>
+<path d="M556 122 C690 87 710 206 855 172 S1010 139 1230 89" opacity="0.37"/>
+<path d="M556 122 C690 81 710 221 855 174 S1010 155 1230 81" opacity="0.45"/>
+<path d="M556 122 C690 76 710 235 855 176 S1010 171 1230 73" opacity="0.58"/>
+<path d="M556 122 C690 70 710 250 855 178 S1010 187 1230 66" opacity="0.75"/>
+<path d="M556 122 C690 65 710 265 855 180 S1010 203 1230 58" opacity="0.98"/>
+</g>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 100 100" x="61" y="60" width="104" height="104">
+  <defs>
+    <linearGradient id="glass" x2=".8" y2="1">
+      <stop stop-color="#528dff"/><stop offset=".38" stop-color="#3021a2"/>
+      <stop offset=".66" stop-color="#221465"/><stop offset="1" stop-color="#7220ae"/>
+    </linearGradient>
+    <radialGradient id="ice" cx=".09" cy=".15" r=".85">
+      <stop stop-color="#58ffff"/><stop offset=".36" stop-color="#337aff" stop-opacity=".82"/><stop offset="1" stop-color="#4038ff" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="rose" cx=".92" cy=".84" r=".79">
+      <stop stop-color="#ff70cc"/><stop offset=".52" stop-color="#b347ff" stop-opacity=".68"/><stop offset="1" stop-color="#6747ff" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="pearl" x1=".15" y1="0" x2=".72" y2="1">
+      <stop stop-color="#c2ffff"/><stop offset=".34" stop-color="#fff"/><stop offset=".67" stop-color="#ecedff"/><stop offset="1" stop-color="#ffccfa"/>
+    </linearGradient>
+    <linearGradient id="blue" x2="1" y2=".36">
+      <stop stop-color="#26deff"/><stop offset=".8" stop-color="#7869fb"/><stop offset="1" stop-color="#3c27c9"/>
+    </linearGradient>
+    <linearGradient id="pink" x2="1" y2=".25">
+      <stop stop-color="#5919db"/><stop offset=".62" stop-color="#ff94ed"/><stop offset="1" stop-color="#fff2ff"/>
+    </linearGradient>
+    <!-- 824 px centered on a 1024 px canvas. macOS supplies the rim and shadow. -->
+    <rect id="tile" x="9.765625" y="9.765625" width="80.46875" height="80.46875" rx="18"/>
+    <clipPath id="clip"><use xlink:href="#tile"/></clipPath>
+    <!-- Folded S. Leave the counter open on both sides at small sizes. -->
+    <g id="ribbons">
+      <path id="s" d="M79 23 C76 30 69 36 59 36 H48 C38 36 37 42 45 43 L59 45 C83 48 71 77 49 77 H21 C24 70 31 64 41 64 H52 C62 64 63 58 55 57 L41 55 C17 52 29 23 51 23Z"/>
+    </g>
+  </defs>
+  <use xlink:href="#tile" fill="url(#glass)"/>
+  <g clip-path="url(#clip)">
+    <use xlink:href="#tile" fill="url(#ice)"/>
+    <use xlink:href="#tile" fill="url(#rose)"/>
+    <path d="M2 49Q49 58 85 3H0" fill="#fff" opacity=".085"/>
+    <path d="M12 98Q51 94 98 35V99" fill="#ffcaff" opacity=".1"/>
+  </g>
+  <use xlink:href="#ribbons" y="2" fill="#1a0353" opacity=".26"/>
+  <use xlink:href="#ribbons" fill="url(#pearl)"/>
+  <path d="M51 23 C29 23 17 52 41 55 L55 57 C37 53 31 30 51 23" fill="url(#blue)"/>
+  <path d="M49 77 C71 77 83 48 59 45 L45 43 C63 47 69 70 49 77" fill="url(#pink)"/>
+</svg>
+
+<text x="194" y="114" fill="#fbfaff" font-size="58" font-weight="700" letter-spacing="-3">Whisperpunk</text>
+<text x="198" y="156" fill="#ced4f4" font-size="21">Hold to dictate. Release to paste.</text>
+</g></svg>

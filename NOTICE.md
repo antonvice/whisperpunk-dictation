@@ -1,0 +1,5 @@
+Whisperpunk includes code adapted from the user's Handy fork: the S1-mini llama.cpp runner and the closed-choice Mac action catalog/validator. Handy is MIT licensed; its copyright notice is retained in licenses/Handy-LICENSE. Model weights are stored outside this repository with their respective notices. Intern-Decision's compiler is hash verified before import. Neither the decision model nor the S1 runner may generate executable commands for the application.
+
+Whisperpunk's Cactus sidecar links the Cactus Compute Needle native runtime, pinned to the Needle3 repository revision c7c415a3d1b3d929014bc6e866d51ebb971f7089. Its Apache-2.0 license is retained in licenses/Cactus-Needle-LICENSE and included in the app's resources. Whistle and Needle3 model license files are retained in their model directories. Native capture, action routing, and execution adapters in this project wrap the published runtime APIs.
+
+The MIT-licensed handy-keys 0.3.4 source is retained in third_party/handy-keys with its license. Its macOS listener is patched so non-blocking callers use an OS-enforced ListenOnly event tap.
